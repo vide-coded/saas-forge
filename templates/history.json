@@ -1,0 +1,17 @@
+{
+  "project": "",
+  "created": "",
+  "lastUpdated": "",
+  "currentPhase": "planning",
+  "tasks": [],
+  "metrics": {
+    "totalTasks": 0,
+    "completed": 0,
+    "inProgress": 0,
+    "remaining": 0,
+    "totalCommits": 0,
+    "totalPRs": 0
+  },
+  "techStack": {},
+  "deployments": []
+}

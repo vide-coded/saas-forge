@@ -1,0 +1,42 @@
+{
+  "name": "saas-forge",
+  "version": "1.0.0",
+  "description": "AI-powered SaaS builder with autonomous agents",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "saas-forge": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "templates"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "saas",
+    "ai",
+    "cli",
+    "generator",
+    "copilot",
+    "automation"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "@inquirer/prompts": "^5.5.0",
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "ora": "^8.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
